@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style_for_calculator.css">
+    <title>Arithmetic Calculator</title>
+</head>
+<body>
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="navbar-content">
+            <div style="display: flex; align-items: center; gap: 1rem;">
+                <div class="navbar-icon">🔢</div>
+                <div>
+                    <div class="navbar-title">Arithmetic Calculator</div>
+                </div>
+            </div>
+            <div class="navbar-tagline">Simple, Fast & Elegant</div>
+        </div>
+    </nav>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Animated Background -->
+        <div class="bg-decoration"></div>
+        <div class="bg-decoration"></div>
+        <div class="bg-decoration"></div>
+
+        <!-- Calculator -->
+        <div class="calculator" role="application" aria-label="Calculator">
+            <div class="display" aria-live="polite" aria-atomic="true">
+                <div class="expression" id="expression" aria-label="Current expression"></div>
+                <div class="result" id="result" aria-label="Result">0</div>
+            </div>
+
+            <div class="keypad" role="group" aria-label="Calculator buttons">
+                <button class="btn function" data-action="clear" aria-label="All clear">AC</button>
+                <button class="btn function" data-action="delete" aria-label="Delete">Del</button>
+                <button class="btn function" data-action="percent" aria-label="Percent">%</button>
+                <button class="btn operator" data-action="divide" aria-label="Divide">÷</button>
+
+                <button class="btn" data-value="7" aria-label="7">7</button>
+                <button class="btn" data-value="8" aria-label="8">8</button>
+                <button class="btn" data-value="9" aria-label="9">9</button>
+                <button class="btn operator" data-action="multiply" aria-label="Multiply">×</button>
+
+                <button class="btn" data-value="4" aria-label="4">4</button>
+                <button class="btn" data-value="5" aria-label="5">5</button>
+                <button class="btn" data-value="6" aria-label="6">6</button>
+                <button class="btn operator" data-action="subtract" aria-label="Subtract">−</button>
+
+                <button class="btn" data-value="1" aria-label="1">1</button>
+                <button class="btn" data-value="2" aria-label="2">2</button>
+                <button class="btn" data-value="3" aria-label="3">3</button>
+                <button class="btn operator" data-action="add" aria-label="Add">+</button>
+
+                <button class="btn" data-value="00" aria-label="Double zero">00</button>
+                <button class="btn" data-value="0" aria-label="0">0</button>
+                <button class="btn" data-value="." aria-label="Decimal point">.</button>
+                <button class="btn equals operator" data-action="equals" aria-label="Equals">=</button>
+            </div>
+
+            <div class="shortcuts">
+                <span class="sr-only">Keyboard shortcuts: Numbers, operators, Enter for equals, Escape for clear, Backspace for delete</span>
+                <span aria-hidden="true">Keyboard: 0-9, +−×÷, Enter, Esc, Backspace</span>
+            </div>
+        </div>
+    </div>
+    <script src="script_for_calculator.js"></script>
+</body>
+</html>
